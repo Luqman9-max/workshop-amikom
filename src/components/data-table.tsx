@@ -32,7 +32,7 @@ export function DataTable<T>({
   data,
   getRowKey,
   emptyMessage = "Tidak ada data",
-}: DataTableProps<T>) {
+}: Readonly<DataTableProps<T>>) {
   return (
     <Table>
       <TableHeader>
