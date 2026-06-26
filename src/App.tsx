@@ -1,20 +1,26 @@
-import { Button } from "@/components/ui/button"
+import { Socials } from "@/components/socials"
+import { ThemeToggle } from "@/components/theme-toggle"
+import { Badge } from "@/components/ui/badge"
 
 export function App() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
+    <main id="home" className="bg-grid min-h-svh px-6 py-12">
+      <div className="mx-auto flex max-w-3xl flex-col gap-10">
+        {/* Header */}
+        <header className="flex flex-col gap-3">
+          <div className="flex items-center justify-between gap-4">
+            <Badge variant="lime">DEVWEB3JOGJA</Badge>
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <Socials />
+              <ThemeToggle />
+            </div>
+          </div>
+          <h1 className="font-display text-4xl leading-tight tracking-tight sm:text-5xl">
+            Workshop Amikom
+          </h1>
+        </header>
       </div>
-    </div>
+    </main>
   )
 }
 
