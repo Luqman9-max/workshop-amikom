@@ -1,4 +1,6 @@
 import { Navbar } from "@/components/navbar"
+import { VaultCard } from "@/components/vault-card.tsx"
+import { ConnectButton } from "@rainbow-me/rainbowkit"
 
 export function App() {
   return (
@@ -10,6 +12,9 @@ export function App() {
             Workshop Amikom
           </h1>
         </header>
+
+        <ConnectButton accountStatus="avatar" showBalance={true} />
+        <VaultCard />
       </div>
     </main>
   )
